@@ -29,7 +29,7 @@ A modern, responsive CRUD (Create, Read, Update, Delete) web application built w
     ```bash
     git clone 
     [https://github.com/NesteaApple/WEB-DEV-student-record-system-php.git]
-    (https://github.com/NesteaApple/WEB-DEV-student-record-system-php.git)
+    (git@github.com:NesteaApple/WEB-DEV-student-record-system-php.git)
     ```
 2.  Open your MySQL manager (like phpMyAdmin) and run the following SQL command to create the database and table:
     ```sql
