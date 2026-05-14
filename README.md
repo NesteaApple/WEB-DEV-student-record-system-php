@@ -56,7 +56,10 @@ A modern, responsive CRUD (Create, Read, Update, Delete) web application built w
     * **Password:** `password123`
 
 ## 📸 Screenshots
-*(Pro-tip: Once you push to GitHub, take a screenshot of your login screen and dashboard, drop them in the repository, and replace this line with the images! Example: `![Dashboard](screenshot.png)`)*
+
+![Alt text](image-1.png) 
+
+![Alt text](image-2.png)
 
 ## 👨‍💻 Author
 
